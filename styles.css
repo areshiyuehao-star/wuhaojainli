@@ -4459,3 +4459,8 @@
 #edit-toolbar { flex-wrap: wrap; max-width: calc(100vw - 20px); }
 #edit-toolbar button { white-space: nowrap; }
 @media(min-width: 721px) and (min-height: 761px) { #edit-toolbar {width: max-content;} }
+
+#works .section-head .section-note { margin: 14px 0 0; text-align: left; }
+#works .works-rail-wrap + .section-head { margin-top: clamp(44px, 6vw, 96px); }
+#showreel .showreel:not([data-video-url]) { cursor: default; }
+#works .work-media img { -webkit-user-drag: none; }

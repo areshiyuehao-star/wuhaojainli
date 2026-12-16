@@ -38,9 +38,6 @@
     const circularGallery = document.querySelector("#graphic-thumbs");
     const galleryPrev = document.querySelector("#gallery-prev");
     const galleryNext = document.querySelector("#gallery-next");
-    const videoWorksGrid = document.querySelector("#works .works-grid");
-    const videoPrev = document.querySelector("#video-prev");
-    const videoNext = document.querySelector("#video-next");
     const imageLightbox = document.querySelector("#image-lightbox");
     const imageLightboxImg = document.querySelector("#image-lightbox-img");
     const imageLightboxCaption = document.querySelector("#image-lightbox-caption");
@@ -1697,11 +1694,13 @@
       });
     };
 
-    const setupVideoWorksSlider = () => {
-      if (!videoWorksGrid) return;
+    const setupVideoWorksSlider = (videoWorksGrid) => {
+      const rail = videoWorksGrid.closest(".works-rail-wrap");
+      const videoPrev = rail.querySelector('[data-slide="prev"]');
+      const videoNext = rail.querySelector('[data-slide="next"]');
       const missingVideoUrlMessage = "\u8bf7\u5148\u8bbe\u7f6e\u8fd9\u4e2a\u89c6\u9891\u4f5c\u54c1\u7684\u94fe\u63a5";
       videoWorksGrid.querySelectorAll(".work-card").forEach((card, index) => {
-        if (!card.dataset.videoUrl) card.dataset.videoUrl = "";
+        if (!card.dataset.videoUrl?.trim()) return;
         const media = card.querySelector(".work-media");
         if (!media || media.querySelector(".video-play-link")) return;
         const title = card.querySelector(".work-meta h3")?.textContent?.trim() || `Video ${index + 1}`;
@@ -1784,6 +1783,8 @@
 
       videoWorksGrid.addEventListener("wheel", (event) => {
         if (Math.abs(event.deltaY) <= Math.abs(event.deltaX)) return;
+        const end = videoWorksGrid.scrollWidth - videoWorksGrid.clientWidth;
+        if (event.deltaY > 0 ? videoWorksGrid.scrollLeft >= end - 1 : videoWorksGrid.scrollLeft <= 1) return;
         event.preventDefault();
         videoWorksGrid.scrollBy({
           left: event.deltaY,
@@ -1824,8 +1825,7 @@
 
     const setupSlideHints = () => {
       const hintText = "\u5de6\u53f3\u6ed1\u52a8\u67e5\u770b";
-      const videoHint = document.querySelector(".video-slider-bar p");
-      if (videoHint) videoHint.textContent = hintText;
+      document.querySelectorAll(".video-slider-bar p").forEach(el => el.textContent = hintText);
 
       document.querySelectorAll(".graphic-gallery.circular-only").forEach((gallery) => {
         if (gallery.querySelector(":scope > .slide-hint")) return;
@@ -1842,7 +1842,7 @@
     loadProfilePhoto();
     setupSlideHints();
     setupGraphicGallery();
-    setupVideoWorksSlider();
+    document.querySelectorAll("#works .works-grid").forEach(setupVideoWorksSlider);
     syncPanelFromSelection();
     syncLayoutPanel();
     updateScrollProgress();

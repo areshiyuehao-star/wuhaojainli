@@ -8,7 +8,7 @@
   <meta property="og:description" content="AIGC video design, motion graphics, visual storytelling.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#09090b">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261216">
 </head>
 <body class="neo-interface">
   <div class="scroll-progress" aria-hidden="true"></div>
@@ -25,7 +25,6 @@
         <a href="#workflow" data-edit-id="editable-002" class="">平面设计</a>
         <a href="#cases" data-edit-id="editable-003" class="">动漫设计</a>
         <a href="#aigc-posters" data-edit-id="editable-119" class="">AIGC海报</a>
-        <a href="#aigc-assets" data-edit-id="editable-109" class="">AIGC资产</a>
         <a href="#contact" data-edit-id="editable-004" class="">联系</a>
       </nav>
       <div style="display:flex; gap:8px;">
@@ -148,7 +147,7 @@
     </section>
 
     <section class="section page-shell" id="showreel">
-      <div class="showreel reveal" role="button" tabindex="0" data-video-url="https://wuhao-u1p3sf15.cdn.7caiyun.com/00-%E4%BD%9C%E5%93%81%E6%80%BB%E8%A7%88-%E4%BC%8D%E6%B5%A9%E4%B8%AA%E4%BA%BA%E4%BD%9C%E5%93%81%E9%9B%86%E6%B7%B7%E5%89%AA.mp4" data-video-title="伍浩个人作品集混剪" data-video-poster="assets/portfolio/showreel/showreel-cover.webp" aria-label="播放伍浩个人作品集混剪" style="transition-delay: 90ms;">
+      <div class="showreel reveal" data-video-title="伍浩个人作品集混剪" data-video-poster="assets/portfolio/showreel/showreel-cover.webp" style="transition-delay: 90ms;">
         <img src="assets/portfolio/showreel/showreel-cover.webp" alt="伍浩个人作品集混剪封面" fetchpriority="high">
         <div class="showreel-content">
           <div>
@@ -156,7 +155,6 @@
             <h3 data-edit-id="editable-022" class="">作品总览</h3>
             <p data-edit-id="editable-023" class="">过往作品混剪</p>
           </div>
-          <span class="play-badge" aria-hidden="true">▶</span>
         </div>
       </div>
     </section>
@@ -164,21 +162,22 @@
     <section class="section page-shell" id="works">
       <div class="section-head reveal" style="transition-delay: 135ms;">
         <div>
-          <span class="kicker" data-edit-id="editable-024">Selected Works</span>
-          <h2 data-edit-id="editable-025" class="">视频作品集</h2>
+          <span class="kicker" data-edit-id="editable-620">Selected Works</span>
+          <h2 data-edit-id="editable-621" class="">AI精品案例</h2>
+          <p class="section-note" data-edit-id="editable-622">精品剧，宣传片，商业项目</p>
         </div>
       </div>
 
       <div class="works-rail-wrap">
-        <div class="video-slider-bar" aria-label="视频作品集滑动控制">
-          <p>Scroll / Drag left to browse video works</p>
+        <div class="video-slider-bar" aria-label="AI精品案例滑动控制">
+          <p>左右滑动查看</p>
           <div class="video-slider-actions">
-            <button class="video-slider-button" id="video-prev" type="button" aria-label="上一组视频作品">&lsaquo;</button>
-            <button class="video-slider-button" id="video-next" type="button" aria-label="下一组视频作品">&rsaquo;</button>
+            <button class="video-slider-button" data-slide="prev" type="button" aria-label="上一组AI精品案例">&lsaquo;</button>
+            <button class="video-slider-button" data-slide="next" type="button" aria-label="下一组AI精品案例">&rsaquo;</button>
           </div>
         </div>
-        <div class="works-grid" aria-label="视频作品集">
-          <article class="work-card reveal" data-video-url="https://wuhao-u1p3sf15.cdn.7caiyun.com/01-%E5%88%AB%E6%83%B9%E6%88%91%E6%88%91%E9%98%B2%E5%BE%A1%E6%8B%89%E6%BB%A1.mp4" style="transition-delay: 180ms; --tilt-x: 0deg; --tilt-y: 0deg;">
+        <div class="works-grid" aria-label="AI精品案例">
+          <article class="work-card reveal" style="transition-delay: 180ms; --tilt-x: 0deg; --tilt-y: 0deg;">
             <div class="work-media">
               <img src="assets/portfolio/video-covers/video-01.webp" alt="别惹我我防御拉满 视频封面" loading="lazy" decoding="async">
             </div>
@@ -192,7 +191,7 @@
             </div>
           </article>
 
-          <article class="work-card reveal" data-video-url="https://wuhao-u1p3sf15.cdn.7caiyun.com/02-%E5%88%AB%E6%83%B9%E6%88%91%E6%88%91%E9%98%B2%E5%BE%A1%E6%8B%89%E6%BB%A12D.mp4" style="transition-delay: 215ms; --tilt-x: 0deg; --tilt-y: 0deg;">
+          <article class="work-card reveal" style="transition-delay: 215ms; --tilt-x: 0deg; --tilt-y: 0deg;">
             <div class="work-media">
               <img src="assets/portfolio/video-covers/video-02.webp" alt="别惹我我防御拉满2D 视频封面" loading="lazy" decoding="async">
             </div>
@@ -206,7 +205,7 @@
             </div>
           </article>
 
-          <article class="work-card reveal" data-video-url="https://wuhao-u1p3sf15.cdn.7caiyun.com/03-%E6%8F%90%E7%BA%BF.mp4" style="transition-delay: 250ms; --tilt-x: 0deg; --tilt-y: 0deg;">
+          <article class="work-card reveal" style="transition-delay: 250ms; --tilt-x: 0deg; --tilt-y: 0deg;">
             <div class="work-media">
               <img src="assets/portfolio/video-covers/video-03.webp" alt="提线 视频封面" loading="lazy" decoding="async">
             </div>
@@ -220,13 +219,12 @@
             </div>
           </article>
 
-          <article class="work-card reveal" data-video-url="https://wuhao-u1p3sf15.cdn.7caiyun.com/04-%E5%BD%B1%E7%9C%BC.mp4" style="transition-delay: 285ms; --tilt-x: 0deg; --tilt-y: 0deg;">
+          <article class="work-card reveal" style="transition-delay: 285ms; --tilt-x: 0deg; --tilt-y: 0deg;">
             <div class="work-media">
               <img src="assets/portfolio/video-covers/video-04.webp" alt="影眼 视频封面" loading="lazy" decoding="async">
             </div>
             <div class="work-meta">
               <h3 data-edit-id="editable-video-04-title">影眼</h3>
-              <p data-edit-id="editable-video-04-desc">视频作品封面展示，点击播放按钮可跳转到对应视频链接。</p>
               <div class="tag-row">
                 <span class="tag" data-edit-id="editable-video-04-tag-1">AIGC Video</span>
                 <span class="tag" data-edit-id="editable-video-04-tag-2">Cover Design</span>
@@ -234,13 +232,12 @@
             </div>
           </article>
 
-          <article class="work-card reveal" data-video-url="https://wuhao-u1p3sf15.cdn.7caiyun.com/05-%E6%98%9F%E6%A0%B8%E7%BA%AA%E5%85%83.mp4" style="transition-delay: 320ms; --tilt-x: 0deg; --tilt-y: 0deg;">
+          <article class="work-card reveal" style="transition-delay: 320ms; --tilt-x: 0deg; --tilt-y: 0deg;">
             <div class="work-media">
               <img src="assets/portfolio/video-covers/video-05.webp" alt="星核纪元 视频封面" loading="lazy" decoding="async">
             </div>
             <div class="work-meta">
               <h3 data-edit-id="editable-video-05-title">星核纪元</h3>
-              <p data-edit-id="editable-video-05-desc">视频作品封面展示，点击播放按钮可跳转到对应视频链接。</p>
               <div class="tag-row">
                 <span class="tag" data-edit-id="editable-video-05-tag-1">AIGC Video</span>
                 <span class="tag" data-edit-id="editable-video-05-tag-2">Cover Design</span>
@@ -248,13 +245,12 @@
             </div>
           </article>
 
-          <article class="work-card reveal" data-video-url="https://wuhao-u1p3sf15.cdn.7caiyun.com/06-%E5%A4%96%E5%9B%BD%E7%9F%AD%E5%89%A7.mp4" style="transition-delay: 355ms; --tilt-x: 0deg; --tilt-y: 0deg;">
+          <article class="work-card reveal" style="transition-delay: 355ms; --tilt-x: 0deg; --tilt-y: 0deg;">
             <div class="work-media">
               <img src="assets/portfolio/video-covers/video-06.webp" alt="外国短剧 视频封面" loading="lazy" decoding="async">
             </div>
             <div class="work-meta">
               <h3 data-edit-id="editable-video-06-title">外国短剧</h3>
-              <p data-edit-id="editable-video-06-desc">视频作品封面展示，点击播放按钮可跳转到对应视频链接。</p>
               <div class="tag-row">
                 <span class="tag" data-edit-id="editable-video-06-tag-1">AIGC Video</span>
                 <span class="tag" data-edit-id="editable-video-06-tag-2">Short Video</span>
@@ -262,13 +258,12 @@
             </div>
           </article>
 
-          <article class="work-card reveal" data-video-url="https://wuhao-u1p3sf15.cdn.7caiyun.com/07-%E5%87%A4%E5%BD%92%E5%B7%A2.mp4" style="transition-delay: 390ms; --tilt-x: 0deg; --tilt-y: 0deg;">
+          <article class="work-card reveal" style="transition-delay: 390ms; --tilt-x: 0deg; --tilt-y: 0deg;">
             <div class="work-media">
               <img src="assets/portfolio/video-covers/video-07.webp" alt="凤归巢 视频封面" loading="lazy" decoding="async">
             </div>
             <div class="work-meta">
               <h3 data-edit-id="editable-video-07-title">凤归巢</h3>
-              <p data-edit-id="editable-video-07-desc">视频作品封面展示，点击播放按钮可跳转到对应视频链接。</p>
               <div class="tag-row">
                 <span class="tag" data-edit-id="editable-video-07-tag-1">AIGC Video</span>
                 <span class="tag" data-edit-id="editable-video-07-tag-2">Cover Design</span>
@@ -276,13 +271,12 @@
             </div>
           </article>
 
-          <article class="work-card reveal" data-video-url="https://wuhao-u1p3sf15.cdn.7caiyun.com/08-%E8%AE%A9%E6%88%91%E5%BD%93%E5%82%80%E5%84%A1%E7%9A%87%E5%B8%9D%E6%88%91%E7%9B%B4%E5%8D%87%E9%99%86%E5%9C%B0%E7%A5%9E%E4%BB%99.mp4" style="transition-delay: 425ms; --tilt-x: 0deg; --tilt-y: 0deg;">
+          <article class="work-card reveal" style="transition-delay: 425ms; --tilt-x: 0deg; --tilt-y: 0deg;">
             <div class="work-media">
               <img src="assets/portfolio/video-covers/video-08.webp" alt="《让我当傀儡皇帝，我直升陆地神仙》 视频封面" loading="lazy" decoding="async">
             </div>
             <div class="work-meta">
               <h3 data-edit-id="editable-video-08-title">《让我当傀儡皇帝，我直升陆地神仙》</h3>
-              <p data-edit-id="editable-video-08-desc">视频作品封面展示，点击播放按钮可跳转到对应视频链接。</p>
               <div class="tag-row">
                 <span class="tag" data-edit-id="editable-video-08-tag-1">AIGC Video</span>
                 <span class="tag" data-edit-id="editable-video-08-tag-2">Cover Design</span>
@@ -290,27 +284,44 @@
             </div>
           </article>
 
-          <article class="work-card reveal" data-video-url="https://wuhao-u1p3sf15.cdn.7caiyun.com/09-%E4%B8%80%E6%9C%9F%E7%94%9F.mp4" style="transition-delay: 460ms; --tilt-x: 0deg; --tilt-y: 0deg;">
+          <article class="work-card reveal" style="transition-delay: 460ms; --tilt-x: 0deg; --tilt-y: 0deg;">
             <div class="work-media">
               <img src="assets/portfolio/video-covers/video-09.webp" alt="一期生 视频封面" loading="lazy" decoding="async">
             </div>
             <div class="work-meta">
               <h3 data-edit-id="editable-video-09-title">一期生</h3>
-              <p data-edit-id="editable-video-09-desc">视频作品封面展示，点击播放按钮可跳转到对应视频链接。</p>
               <div class="tag-row">
                 <span class="tag" data-edit-id="editable-video-09-tag-1">AIGC Video</span>
                 <span class="tag" data-edit-id="editable-video-09-tag-2">Cover Design</span>
               </div>
             </div>
           </article>
+        </div>
+      </div>
 
-          <article class="work-card reveal" data-video-url="https://wuhao-u1p3sf15.cdn.7caiyun.com/10-%E5%90%91%E5%89%8D%E5%90%91%E6%B5%B7%E5%AE%A3%E4%BC%A0%E8%A7%86%E9%A2%91.mp4" style="transition-delay: 495ms; --tilt-x: 0deg; --tilt-y: 0deg;">
+      <div class="section-head reveal" style="transition-delay: 135ms;">
+        <div>
+          <span class="kicker" data-edit-id="editable-720">Short Videos</span>
+          <h2 data-edit-id="editable-721" class="">AI短视频案例</h2>
+          <p class="section-note" data-edit-id="editable-722">ip账号，商业ip项目</p>
+        </div>
+      </div>
+
+      <div class="works-rail-wrap">
+        <div class="video-slider-bar" aria-label="AI短视频案例滑动控制">
+          <p>左右滑动查看</p>
+          <div class="video-slider-actions">
+            <button class="video-slider-button" data-slide="prev" type="button" aria-label="上一组AI短视频案例">&lsaquo;</button>
+            <button class="video-slider-button" data-slide="next" type="button" aria-label="下一组AI短视频案例">&rsaquo;</button>
+          </div>
+        </div>
+        <div class="works-grid" aria-label="AI短视频案例">
+          <article class="work-card reveal" style="transition-delay: 495ms; --tilt-x: 0deg; --tilt-y: 0deg;">
             <div class="work-media">
               <img src="assets/portfolio/video-covers/video-10.webp" alt="向前向海 视频封面" loading="lazy" decoding="async">
             </div>
             <div class="work-meta">
               <h3 data-edit-id="editable-video-10-title">向前向海</h3>
-              <p data-edit-id="editable-video-10-desc">视频作品封面展示，点击播放按钮可跳转到对应视频链接。</p>
               <div class="tag-row">
                 <span class="tag" data-edit-id="editable-video-10-tag-1">AIGC Video</span>
                 <span class="tag" data-edit-id="editable-video-10-tag-2">Cover Design</span>
@@ -318,13 +329,12 @@
             </div>
           </article>
 
-          <article class="work-card reveal" data-video-url="https://wuhao-u1p3sf15.cdn.7caiyun.com/11-%E5%A5%BD%E6%9C%8B%E5%8F%8B%E7%B3%BB%E5%88%97.mp4" style="transition-delay: 530ms; --tilt-x: 0deg; --tilt-y: 0deg;">
+          <article class="work-card reveal" style="transition-delay: 530ms; --tilt-x: 0deg; --tilt-y: 0deg;">
             <div class="work-media">
               <img src="assets/portfolio/video-covers/video-11.webp" alt="《好朋友》 视频封面" loading="lazy" decoding="async">
             </div>
             <div class="work-meta">
               <h3 data-edit-id="editable-video-11-title">《好朋友》</h3>
-              <p data-edit-id="editable-video-11-desc">视频作品封面展示，点击播放按钮可跳转到对应视频链接。</p>
               <div class="tag-row">
                 <span class="tag" data-edit-id="editable-video-11-tag-1">AIGC Video</span>
                 <span class="tag" data-edit-id="editable-video-11-tag-2">Cover Design</span>
@@ -332,13 +342,12 @@
             </div>
           </article>
 
-          <article class="work-card reveal" data-video-url="https://wuhao-u1p3sf15.cdn.7caiyun.com/12-%E6%96%B0%E5%B9%B4%E8%B4%BA%E5%B2%81.mp4" style="transition-delay: 565ms; --tilt-x: 0deg; --tilt-y: 0deg;">
+          <article class="work-card reveal" style="transition-delay: 565ms; --tilt-x: 0deg; --tilt-y: 0deg;">
             <div class="work-media">
               <img src="assets/portfolio/video-covers/video-12.webp" alt="《新年贺岁》 视频封面" loading="lazy" decoding="async">
             </div>
             <div class="work-meta">
               <h3 data-edit-id="editable-video-12-title">《新年贺岁》</h3>
-              <p data-edit-id="editable-video-12-desc">视频作品封面展示，点击播放按钮可跳转到对应视频链接。</p>
               <div class="tag-row">
                 <span class="tag" data-edit-id="editable-video-12-tag-1">AIGC Video</span>
                 <span class="tag" data-edit-id="editable-video-12-tag-2">Cover Design</span>
@@ -346,13 +355,12 @@
             </div>
           </article>
 
-          <article class="work-card reveal" data-video-url="https://wuhao-u1p3sf15.cdn.7caiyun.com/13-%E6%96%B0%E5%B9%B4%E5%8F%91%E7%BA%A2%E5%8C%85.mp4" style="transition-delay: 600ms; --tilt-x: 0deg; --tilt-y: 0deg;">
+          <article class="work-card reveal" style="transition-delay: 600ms; --tilt-x: 0deg; --tilt-y: 0deg;">
             <div class="work-media">
               <img src="assets/portfolio/video-covers/video-13.webp" alt="《新年发红包》 视频封面" loading="lazy" decoding="async">
             </div>
             <div class="work-meta">
               <h3 data-edit-id="editable-video-13-title">《新年发红包》</h3>
-              <p data-edit-id="editable-video-13-desc">视频作品封面展示，点击播放按钮可跳转到对应视频链接。</p>
               <div class="tag-row">
                 <span class="tag" data-edit-id="editable-video-13-tag-1">AIGC Video</span>
                 <span class="tag" data-edit-id="editable-video-13-tag-2">Cover Design</span>
@@ -468,95 +476,6 @@
       </div>
     </section>
 
-    <section class="section page-shell" id="aigc-assets">
-      <div class="section-head reveal" style="transition-delay: 260ms;">
-        <div>
-          <span class="kicker" data-edit-id="editable-106">AIGC Asset Portfolio</span>
-          <h2 data-edit-id="editable-107" class="">AIGC资产设计</h2>
-        </div>
-        <p class="section-note" data-edit-id="editable-108">整理模型资产、角色资产、场景资产、视觉组件与可复用素材，呈现面向内容生产流程的AIGC资产设计能力。</p>
-      </div>
-
-      <div class="asset-gallery-stack reveal" id="asset-gallery" style="transition-delay: 260ms;" aria-label="AIGC资产设计分类滑动预览">
-        <div class="asset-gallery-row">
-          <div class="asset-row-head">
-            <span class="kicker" data-edit-id="editable-113">Asset 01</span>
-            <h3 data-edit-id="editable-114">角色设计</h3>
-            <p data-edit-id="editable-115">角色设定、服装风格、表情状态和可延展的视觉资产。</p>
-          </div>
-          <div class="graphic-gallery portfolio-gallery circular-only" aria-label="角色设计滑动预览">
-                                                <div class="circular-gallery" aria-label="滚轮左右切换角色设计作品">
-              <button class="gallery-nav gallery-nav-prev" type="button" aria-label="上一张">‹</button>
-              <button class="gallery-nav gallery-nav-next" type="button" aria-label="下一张">›</button>
-              <button class="graphic-thumb circular-gallery-item has-art is-active" type="button" data-title="主角设定" data-name="主角设定" style="--gallery-image: url('assets/portfolio/asset-character/character-01.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-character/character-01.webp" src="assets/thumbs/asset-character/character-01.webp" alt="主角设定" loading="lazy" decoding="async"></div><span>01</span><strong>主角设定</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="人物角色_01" data-name="人物角色_01" style="--gallery-image: url('assets/portfolio/asset-character/character-02.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-character/character-02.webp" src="assets/thumbs/asset-character/character-02.webp" alt="人物角色_01" loading="lazy" decoding="async"></div><span>02</span><strong>人物角色_01</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="人物角色_02" data-name="人物角色_02" style="--gallery-image: url('assets/portfolio/asset-character/character-03.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-character/character-03.webp" src="assets/thumbs/asset-character/character-03.webp" alt="人物角色_02" loading="lazy" decoding="async"></div><span>03</span><strong>人物角色_02</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="人物角色_03" data-name="人物角色_03" style="--gallery-image: url('assets/portfolio/asset-character/character-04.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-character/character-04.webp" src="assets/thumbs/asset-character/character-04.webp" alt="人物角色_03" loading="lazy" decoding="async"></div><span>04</span><strong>人物角色_03</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="人物角色_04" data-name="人物角色_04" style="--gallery-image: url('assets/portfolio/asset-character/character-05.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-character/character-05.webp" src="assets/thumbs/asset-character/character-05.webp" alt="人物角色_04" loading="lazy" decoding="async"></div><span>05</span><strong>人物角色_04</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="人物角色_05" data-name="人物角色_05" style="--gallery-image: url('assets/portfolio/asset-character/character-06.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-character/character-06.webp" src="assets/thumbs/asset-character/character-06.webp" alt="人物角色_05" loading="lazy" decoding="async"></div><span>06</span><strong>人物角色_05</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="非人角色_01" data-name="非人角色_01" style="--gallery-image: url('assets/portfolio/asset-character/character-07.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-character/character-07.webp" src="assets/thumbs/asset-character/character-07.webp" alt="非人角色_01" loading="lazy" decoding="async"></div><span>07</span><strong>非人角色_01</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="非人角色_02" data-name="非人角色_02" style="--gallery-image: url('assets/portfolio/asset-character/character-08.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-character/character-08.webp" src="assets/thumbs/asset-character/character-08.webp" alt="非人角色_02" loading="lazy" decoding="async"></div><span>08</span><strong>非人角色_02</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="非人角色_03" data-name="非人角色_03" style="--gallery-image: url('assets/portfolio/asset-character/character-09.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-character/character-09.webp" src="assets/thumbs/asset-character/character-09.webp" alt="非人角色_03" loading="lazy" decoding="async"></div><span>09</span><strong>非人角色_03</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="非人角色_04" data-name="非人角色_04" style="--gallery-image: url('assets/portfolio/asset-character/character-10.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-character/character-10.webp" src="assets/thumbs/asset-character/character-10.webp" alt="非人角色_04" loading="lazy" decoding="async"></div><span>10</span><strong>非人角色_04</strong></button>
-            </div>
-          </div>
-        </div>
-
-        <div class="asset-gallery-row">
-          <div class="asset-row-head">
-            <span class="kicker" data-edit-id="editable-116">Asset 02</span>
-            <h3 data-edit-id="editable-117">场景设计</h3>
-            <p data-edit-id="editable-118">场景概念、空间氛围、镜头背景和故事世界观资产。</p>
-          </div>
-          <div class="graphic-gallery portfolio-gallery circular-only" aria-label="场景设计滑动预览">
-                                                <div class="circular-gallery" aria-label="滚轮左右切换场景设计作品">
-              <button class="gallery-nav gallery-nav-prev" type="button" aria-label="上一张">‹</button>
-              <button class="gallery-nav gallery-nav-next" type="button" aria-label="下一张">›</button>
-              <button class="graphic-thumb circular-gallery-item has-art is-active" type="button" data-title="九天雷劫阵幻境" data-name="九天雷劫阵幻境" style="--gallery-image: url('assets/portfolio/asset-scene/scene-01.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-01.webp" src="assets/thumbs/asset-scene/scene-01.webp" alt="九天雷劫阵幻境" loading="lazy" decoding="async"></div><span>01</span><strong>九天雷劫阵幻境</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="人妖分界线（九视图）" data-name="人妖分界线（九视图）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-02.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-02.webp" src="assets/thumbs/asset-scene/scene-02.webp" alt="人妖分界线（九视图）" loading="lazy" decoding="async"></div><span>02</span><strong>人妖分界线（九视图）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="人族边境防线  战场" data-name="人族边境防线  战场" style="--gallery-image: url('assets/portfolio/asset-scene/scene-03.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-03.webp" src="assets/thumbs/asset-scene/scene-03.webp" alt="人族边境防线  战场" loading="lazy" decoding="async"></div><span>03</span><strong>人族边境防线  战场</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="厨房（九视图）" data-name="厨房（九视图）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-04.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-04.webp" src="assets/thumbs/asset-scene/scene-04.webp" alt="厨房（九视图）" loading="lazy" decoding="async"></div><span>04</span><strong>厨房（九视图）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="叶凝宫殿（花园）" data-name="叶凝宫殿（花园）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-05.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-05.webp" src="assets/thumbs/asset-scene/scene-05.webp" alt="叶凝宫殿（花园）" loading="lazy" decoding="async"></div><span>05</span><strong>叶凝宫殿（花园）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="君笙歌密室" data-name="君笙歌密室" style="--gallery-image: url('assets/portfolio/asset-scene/scene-06.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-06.webp" src="assets/thumbs/asset-scene/scene-06.webp" alt="君笙歌密室" loading="lazy" decoding="async"></div><span>06</span><strong>君笙歌密室</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="夜外小镇街道（九视图）" data-name="夜外小镇街道（九视图）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-07.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-07.webp" src="assets/thumbs/asset-scene/scene-07.webp" alt="夜外小镇街道（九视图）" loading="lazy" decoding="async"></div><span>07</span><strong>夜外小镇街道（九视图）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="大长老房间" data-name="大长老房间" style="--gallery-image: url('assets/portfolio/asset-scene/scene-08.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-08.webp" src="assets/thumbs/asset-scene/scene-08.webp" alt="大长老房间" loading="lazy" decoding="async"></div><span>08</span><strong>大长老房间</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="天剑宗密谈室（九视图）" data-name="天剑宗密谈室（九视图）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-09.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-09.webp" src="assets/thumbs/asset-scene/scene-09.webp" alt="天剑宗密谈室（九视图）" loading="lazy" decoding="async"></div><span>09</span><strong>天剑宗密谈室（九视图）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="天剑宗庭院" data-name="天剑宗庭院" style="--gallery-image: url('assets/portfolio/asset-scene/scene-10.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-10.webp" src="assets/thumbs/asset-scene/scene-10.webp" alt="天剑宗庭院" loading="lazy" decoding="async"></div><span>10</span><strong>天剑宗庭院</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="妖兽荒漠幻境" data-name="妖兽荒漠幻境" style="--gallery-image: url('assets/portfolio/asset-scene/scene-11.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-11.webp" src="assets/thumbs/asset-scene/scene-11.webp" alt="妖兽荒漠幻境" loading="lazy" decoding="async"></div><span>11</span><strong>妖兽荒漠幻境</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="妖尊大殿" data-name="妖尊大殿" style="--gallery-image: url('assets/portfolio/asset-scene/scene-12.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-12.webp" src="assets/thumbs/asset-scene/scene-12.webp" alt="妖尊大殿" loading="lazy" decoding="async"></div><span>12</span><strong>妖尊大殿</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="宗门大比（九视图）" data-name="宗门大比（九视图）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-13.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-13.webp" src="assets/thumbs/asset-scene/scene-13.webp" alt="宗门大比（九视图）" loading="lazy" decoding="async"></div><span>13</span><strong>宗门大比（九视图）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="山下小镇  客栈" data-name="山下小镇  客栈" style="--gallery-image: url('assets/portfolio/asset-scene/scene-14.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-14.webp" src="assets/thumbs/asset-scene/scene-14.webp" alt="山下小镇  客栈" loading="lazy" decoding="async"></div><span>14</span><strong>山下小镇  客栈</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="山下村庄（废墟）" data-name="山下村庄（废墟）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-15.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-15.webp" src="assets/thumbs/asset-scene/scene-15.webp" alt="山下村庄（废墟）" loading="lazy" decoding="async"></div><span>15</span><strong>山下村庄（废墟）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="幻境内与外的交界处（九视图）" data-name="幻境内与外的交界处（九视图）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-16.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-16.webp" src="assets/thumbs/asset-scene/scene-16.webp" alt="幻境内与外的交界处（九视图）" loading="lazy" decoding="async"></div><span>16</span><strong>幻境内与外的交界处（九视图）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="幻境内部花海（九视图）" data-name="幻境内部花海（九视图）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-17.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-17.webp" src="assets/thumbs/asset-scene/scene-17.webp" alt="幻境内部花海（九视图）" loading="lazy" decoding="async"></div><span>17</span><strong>幻境内部花海（九视图）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="废墟旁(九视图)" data-name="废墟旁(九视图)" style="--gallery-image: url('assets/portfolio/asset-scene/scene-18.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-18.webp" src="assets/thumbs/asset-scene/scene-18.webp" alt="废墟旁(九视图)" loading="lazy" decoding="async"></div><span>18</span><strong>废墟旁(九视图)</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="悬崖边虚空（最后一集）" data-name="悬崖边虚空（最后一集）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-19.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-19.webp" src="assets/thumbs/asset-scene/scene-19.webp" alt="悬崖边虚空（最后一集）" loading="lazy" decoding="async"></div><span>19</span><strong>悬崖边虚空（最后一集）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="悬崖（九视图）" data-name="悬崖（九视图）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-20.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-20.webp" src="assets/thumbs/asset-scene/scene-20.webp" alt="悬崖（九视图）" loading="lazy" decoding="async"></div><span>20</span><strong>悬崖（九视图）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="施法后的秘境" data-name="施法后的秘境" style="--gallery-image: url('assets/portfolio/asset-scene/scene-21.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-21.webp" src="assets/thumbs/asset-scene/scene-21.webp" alt="施法后的秘境" loading="lazy" decoding="async"></div><span>21</span><strong>施法后的秘境</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="森林（九视图）" data-name="森林（九视图）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-22.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-22.webp" src="assets/thumbs/asset-scene/scene-22.webp" alt="森林（九视图）" loading="lazy" decoding="async"></div><span>22</span><strong>森林（九视图）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="沈念房间（九视图）" data-name="沈念房间（九视图）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-23.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-23.webp" src="assets/thumbs/asset-scene/scene-23.webp" alt="沈念房间（九视图）" loading="lazy" decoding="async"></div><span>23</span><strong>沈念房间（九视图）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="涧云宗后山" data-name="涧云宗后山" style="--gallery-image: url('assets/portfolio/asset-scene/scene-24.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-24.webp" src="assets/thumbs/asset-scene/scene-24.webp" alt="涧云宗后山" loading="lazy" decoding="async"></div><span>24</span><strong>涧云宗后山</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="涧云宗后山森林" data-name="涧云宗后山森林" style="--gallery-image: url('assets/portfolio/asset-scene/scene-25.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-25.webp" src="assets/thumbs/asset-scene/scene-25.webp" alt="涧云宗后山森林" loading="lazy" decoding="async"></div><span>25</span><strong>涧云宗后山森林</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="涧云宗大堂（九视图）" data-name="涧云宗大堂（九视图）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-26.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-26.webp" src="assets/thumbs/asset-scene/scene-26.webp" alt="涧云宗大堂（九视图）" loading="lazy" decoding="async"></div><span>26</span><strong>涧云宗大堂（九视图）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="涧云宗山门（九视图）" data-name="涧云宗山门（九视图）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-27.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-27.webp" src="assets/thumbs/asset-scene/scene-27.webp" alt="涧云宗山门（九视图）" loading="lazy" decoding="async"></div><span>27</span><strong>涧云宗山门（九视图）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="涧云宗议事厅" data-name="涧云宗议事厅" style="--gallery-image: url('assets/portfolio/asset-scene/scene-28.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-28.webp" src="assets/thumbs/asset-scene/scene-28.webp" alt="涧云宗议事厅" loading="lazy" decoding="async"></div><span>28</span><strong>涧云宗议事厅</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="秘境入口（九视图）" data-name="秘境入口（九视图）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-29.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-29.webp" src="assets/thumbs/asset-scene/scene-29.webp" alt="秘境入口（九视图）" loading="lazy" decoding="async"></div><span>29</span><strong>秘境入口（九视图）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="秘境内" data-name="秘境内" style="--gallery-image: url('assets/portfolio/asset-scene/scene-30.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-30.webp" src="assets/thumbs/asset-scene/scene-30.webp" alt="秘境内" loading="lazy" decoding="async"></div><span>30</span><strong>秘境内</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="秘境洞穴（九视图）" data-name="秘境洞穴（九视图）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-31.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-31.webp" src="assets/thumbs/asset-scene/scene-31.webp" alt="秘境洞穴（九视图）" loading="lazy" decoding="async"></div><span>31</span><strong>秘境洞穴（九视图）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="秘境深处（九视图）" data-name="秘境深处（九视图）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-32.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-32.webp" src="assets/thumbs/asset-scene/scene-32.webp" alt="秘境深处（九视图）" loading="lazy" decoding="async"></div><span>32</span><strong>秘境深处（九视图）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="落凤坡" data-name="落凤坡" style="--gallery-image: url('assets/portfolio/asset-scene/scene-33.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-33.webp" src="assets/thumbs/asset-scene/scene-33.webp" alt="落凤坡" loading="lazy" decoding="async"></div><span>33</span><strong>落凤坡</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="训练场（九视图）" data-name="训练场（九视图）" style="--gallery-image: url('assets/portfolio/asset-scene/scene-34.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-34.webp" src="assets/thumbs/asset-scene/scene-34.webp" alt="训练场（九视图）" loading="lazy" decoding="async"></div><span>34</span><strong>训练场（九视图）</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="诛妖台" data-name="诛妖台" style="--gallery-image: url('assets/portfolio/asset-scene/scene-35.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-35.webp" src="assets/thumbs/asset-scene/scene-35.webp" alt="诛妖台" loading="lazy" decoding="async"></div><span>35</span><strong>诛妖台</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="边境营地  篝火点" data-name="边境营地  篝火点" style="--gallery-image: url('assets/portfolio/asset-scene/scene-36.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-36.webp" src="assets/thumbs/asset-scene/scene-36.webp" alt="边境营地  篝火点" loading="lazy" decoding="async"></div><span>36</span><strong>边境营地  篝火点</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="风狸上古神域记忆幻境" data-name="风狸上古神域记忆幻境" style="--gallery-image: url('assets/portfolio/asset-scene/scene-37.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-37.webp" src="assets/thumbs/asset-scene/scene-37.webp" alt="风狸上古神域记忆幻境" loading="lazy" decoding="async"></div><span>37</span><strong>风狸上古神域记忆幻境</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="风狸神域・上古草原" data-name="风狸神域・上古草原" style="--gallery-image: url('assets/portfolio/asset-scene/scene-38.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-38.webp" src="assets/thumbs/asset-scene/scene-38.webp" alt="风狸神域・上古草原" loading="lazy" decoding="async"></div><span>38</span><strong>风狸神域・上古草原</strong></button>
-              <button class="graphic-thumb circular-gallery-item has-art" type="button" data-title="风狸神域・神魔战场" data-name="风狸神域・神魔战场" style="--gallery-image: url('assets/portfolio/asset-scene/scene-39.webp');"><div class="gallery-art"><img data-full="assets/portfolio/asset-scene/scene-39.webp" src="assets/thumbs/asset-scene/scene-39.webp" alt="风狸神域・神魔战场" loading="lazy" decoding="async"></div><span>39</span><strong>风狸神域・神魔战场</strong></button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section class="section page-shell" id="contact">
       <div class="about-grid">
         <div class="reveal" style="transition-delay: 260ms;">
@@ -617,6 +536,6 @@
     </div>
   </div>
 
-  <script src="portfolio.js"></script>
+  <script src="portfolio.js?v=20261216"></script>
   <script src="backup.js"></script>
 </body></html>
