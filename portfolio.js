@@ -708,11 +708,40 @@
       return player;
     };
 
+    // Prepare metadata only after deliberate hover or keyboard focus.
+    let prepareTimer;
+    let prepareBudget = 3;
+    for (const card of document.querySelectorAll(".showreel[data-video-url], .work-card[data-video-url]")) {
+      const cancel = () => clearTimeout(prepareTimer);
+      const prepare = () => {
+        cancel();
+        prepareTimer = setTimeout(() => {
+          const net = navigator.connection;
+          const video = videoLightboxPlayerElement;
+          if (!video || videoLightboxPlayer || document.hidden || !prepareBudget ||
+              net?.saveData || /2g|3g/.test(net?.effectiveType || "") ||
+              video.src === card.dataset.videoUrl) return;
+          prepareBudget--;
+          video.autoplay = false;
+          video.preload = "metadata";
+          video.src = card.dataset.videoUrl;
+        }, 450);
+      };
+      card.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") prepare(); });
+      card.addEventListener("pointerleave", cancel);
+      card.addEventListener("focusin", prepare);
+      card.addEventListener("focusout", cancel);
+    }
+
     const createVideoLightboxPlayer = ({ title, videoUrl, poster }) => {
       if (!videoLightboxFrame || !videoUrl) return null;
-      destroyVideoLightboxPlayer();
+      clearTimeout(prepareTimer);
+      const reuse = !videoLightboxPlayer && videoLightboxPlayerElement?.src === videoUrl &&
+        !videoLightboxPlayerElement.error && videoLightboxPlayerElement.networkState !== 3;
+      if (!reuse) destroyVideoLightboxPlayer();
       const player = videoLightboxPlayerElement || videoLightboxFrame.querySelector("video");
       if (!player) return null;
+      let retried = false;
       const currentToken = videoLightboxOpenToken + 1;
       videoLightboxOpenToken = currentToken;
 
@@ -742,15 +771,11 @@
       player.dataset.originalVideoUrl = videoUrl;
       player.dataset.currentVideoTitle = title || "视频作品";
       player.dataset.videoPoster = poster || "";
-      player.src = getFreshVideoUrl(videoUrl);
+      if (!reuse) player.src = getFreshVideoUrl(videoUrl);
 
       if (player.dataset.lightboxBound !== "true") {
         player.dataset.lightboxBound = "true";
-        player.addEventListener("loadedmetadata", () => {
-          if (videoLightboxPlayer !== player) return;
-          clearVideoPoster(player);
-          setVideoLightboxStatus("视频已准备好，正在播放。");
-        });
+        
         player.addEventListener("loadeddata", () => {
           if (videoLightboxPlayer !== player) return;
           clearVideoPoster(player);
@@ -764,10 +789,7 @@
           if (videoLightboxPlayer !== player) return;
           setVideoLightboxStatus("视频正在缓冲。文件较大时，手机端可能需要多等待一会儿。");
         });
-        player.addEventListener("play", () => {
-          if (videoLightboxPlayer !== player) return;
-          clearVideoPoster(player);
-        });
+        
         player.addEventListener("playing", () => {
           if (videoLightboxPlayer !== player) return;
           clearVideoPoster(player);
@@ -782,14 +804,27 @@
         });
         player.addEventListener("error", () => {
           if (videoLightboxPlayer !== player) return;
-          clearVideoPoster(player);
-          setVideoLightboxStatus("当前浏览器加载或解码视频失败。请刷新重试，或使用支持 H.264 MP4 的浏览器打开。");
+          if (player.error?.code === 2 && !retried) {
+            retried = true;
+            const resume = player.currentTime;
+            setVideoLightboxStatus("连接中断，正在重试…");
+            window.setTimeout(() => {
+              if (videoLightboxPlayer !== player || currentToken !== videoLightboxOpenToken) return;
+              if (resume > 0) player.addEventListener("loadedmetadata", () => {
+                if (videoLightboxPlayer === player) player.currentTime = resume;
+              }, { once: true });
+              player.load();
+              attemptVideoAutoplay(player);
+            }, 900);
+            return;
+          }
+          setVideoLightboxStatus("视频暂时无法播放，请关闭后重试。");
         });
       }
 
       videoLightboxPlayer = player;
       player.hidden = false;
-      player.load();
+      if (!reuse) player.load();
       return player;
     };
 
